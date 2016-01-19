@@ -1,0 +1,1 @@
+Contact details: [Andreas Bircher](mailto:bircher@gmx.ch), [Kostas Alexis](mailto:konstantinos.alexis@mavt.ethz.ch), [Autonomous Systems Lab](http://www.asl.ethz.ch)
