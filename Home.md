@@ -6,7 +6,7 @@ The receding horizon next best view planner is a real-time capable exploration p
 Specifically, the planner maintains a occupancy map of its environment. This guarantees, that paths are only planned within free space, while giving a notion on exploration progress. While the standard gain is the visible, yet unmapped volume/area, a gain coefficient can also be assigned to occupied or free space. A custom gain model depending on the occupancy probability can be encoded. If the exploration is driven by surface of a mesh model, the gain is computed by the amount of surface that can be inspected. All versions can also be run in a multi agent setup.
 
 ### Launching the Planner in a Gazebo Simulation
-To install the necessary packages refer to the [installation guide](https://github.com/ethz-asl/nbvp_planning/wiki/Installation-Instructions). In order to launch the demo scenario for volumetric exploration in [RotorS Simulator](https://github.com/ethz-asl/rotors_simulator) type:
+To install the necessary packages refer to the [installation guide](https://github.com/ethz-asl/nbvplanner/wiki/Installation-Instructions). In order to launch the demo scenario for volumetric exploration in [RotorS Simulator](https://github.com/ethz-asl/rotors_simulator) type:
 ```sh
 roslaunch interface_nbvp_rotors flat_exploration.launch
 ```
@@ -21,14 +21,14 @@ roslaunch interface_nbvp_rotors multiagent_flat_exploration.launch
 ```sh
 roslaunch interface_nbvp_rotors multiagent_area_exploration.launch
 ```
-More information about the demo can be found on the [demo page](https://github.com/ethz-asl/nbvp_planning/wiki/Demo-Scenario)
+More information about the demo can be found on the [demo page](https://github.com/ethz-asl/nbvplanner/wiki/Demo-Scenario)
 ### Contents
-* [Installation Instructions](https://github.com/ethz-asl/nbvp_planning/wiki/Installation-Instructions)
-* [Visualization](https://github.com/ethz-asl/nbvp_planning/wiki/Visualization)
-* [Demo Scenario](https://github.com/ethz-asl/nbvp_planning/wiki/Demo-Scenario)
-* [Interface](https://github.com/ethz-asl/nbvp_planning/wiki/Interface)
-* [Parameters](https://github.com/ethz-asl/nbvp_planning/wiki/Parameters)
-* [Multi Agent Setup](https://github.com/ethz-asl/nbvp_planning/wiki/Multi-Agent-Setup)
+* [Installation Instructions](https://github.com/ethz-asl/nbvplanner/wiki/Installation-Instructions)
+* [Visualization](https://github.com/ethz-asl/nbvplanner/wiki/Visualization)
+* [Demo Scenario](https://github.com/ethz-asl/nbvplanner/wiki/Demo-Scenario)
+* [Interface](https://github.com/ethz-asl/nbvplanner/wiki/Interface)
+* [Parameters](https://github.com/ethz-asl/nbvplanner/wiki/Parameters)
+* [Multi Agent Setup](https://github.com/ethz-asl/nbvplanner/wiki/Multi-Agent-Setup)
 
 ### Credits
 

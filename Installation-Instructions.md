@@ -1,7 +1,7 @@
 The use of this package requires the installation of ROS, ideally Indigo or later. Refer to the ROS tutorials for further information. To set up the planner copy it to your catkin workspace along with its dependencies: 
 
 ```sh
-git clone https://github.com/ethz-asl/nbvp_planning.git
+git clone https://github.com/ethz-asl/nbvplanner.git
 git clone https://github.com/ethz-asl/catkin_simple.git
 git clone https://github.com/ethz-asl/eigen_catkin.git
 git clone https://github.com/ethz-asl/volumetric_mapping.git

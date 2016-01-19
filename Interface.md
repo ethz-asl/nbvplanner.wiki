@@ -40,7 +40,7 @@ while (ros::ok()) {
 * `peer_pose_1` ([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)) - vehicle pose of peer agent 1 (if applicable).
 * `peer_pose_2` ([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)) - vehicle pose of peer agent 2 (if applicable).
 * `peer_pose_3` ([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)) - vehicle pose of peer agent 3 (if applicable).
-* `/evasionSegment` ([multiagent_collision_check::Segment](https://github.com/ethz-asl/nbvp_planning/blob/master/multiagent_collision_check/msg/Segment.msg)) - path segments of peer agents for collision avoidance (never needs remaping).
+* `/evasionSegment` ([multiagent_collision_check::Segment](https://github.com/ethz-asl/nbvplanner/blob/master/multiagent_collision_check/msg/Segment.msg)) - path segments of peer agents for collision avoidance (never needs remaping).
 
 #### Published Topics
 * `octomap_occupied` ([visualization_msgs/MarkerArray](http://docs.ros.org/api/visualization_msgs/html/msg/MarkerArray.html)) - marker array showing occupied octomap cells, colored by z.
@@ -55,4 +55,4 @@ while (ros::ok()) {
 * `get_map` ([octomap_msgs/GetOctomap](http://docs.ros.org/indigo/api/octomap_msgs/html/srv/GetOctomap.html)) - returns binary octomap message.
 * `save_map` ([volumetric_msgs/SaveMap](https://github.com/ethz-asl/volumetric_mapping/blob/master/volumetric_msgs/srv/SaveMap.srv)) - save map to the specified `file_path`.
 * `load_map` ([volumetric_msgs/LoadMap](https://github.com/ethz-asl/volumetric_mapping/blob/master/volumetric_msgs/srv/LoadMap.srv)) - load map from the specified `file_path`.
-* `nbvplanner` ([nbvplanner/nbvp_srv](https://github.com/ethz-asl/nbvp_planning/blob/master/nbvplanner/srv/nbvp_srv.srv)) - plan the next step.
+* `nbvplanner` ([nbvplanner/nbvp_srv](https://github.com/ethz-asl/nbvplanner/blob/master/nbvplanner/srv/nbvp_srv.srv)) - plan the next step.
