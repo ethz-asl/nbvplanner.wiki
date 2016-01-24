@@ -1,7 +1,7 @@
 ### Volumetric Exploration
 To demonstrate the use of the planner, demo scenarios in simulation are included in the provided package. The space considered for exploration is a 14x14m flat, where one piece is separated by a wall with a narrow passage.
 
-![Firefly hexacopter in the RotorS simulator, performing exploration of a flat](https://github.com/ethz-asl/nbvpplanner/blob/master/demo/rotors.png)
+![Firefly hexacopter in the RotorS simulator, performing exploration of a flat](https://github.com/ethz-asl/nbvplanner/blob/master/demo/rotors.png)
 
 Firefly hexacopter in the RotorS simulator, performing exploration of a flat.
 
@@ -12,7 +12,7 @@ roslaunch interface_nbvp_rotors flat_exploration.launch
 ```
 
 This launches the planner, as well as the gazebo based simulator RotorS, simulating an instance of a firefly hexacopter.
-You can display the exploration progress in rviz following the [visualization guid](https://github.com/ethz-asl/nbvpplanner/wiki/Visualization). The result should look similar to this:
+You can display the exploration progress in rviz following the [visualization guid](https://github.com/ethz-asl/nbvplanner/wiki/Visualization). The result should look similar to this:
 
 ![Exploration instant 1](https://github.com/ethz-asl/nbvplanner/blob/master/demo/exploration1.png)
 
