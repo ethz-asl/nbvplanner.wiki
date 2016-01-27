@@ -17,8 +17,9 @@ Moreover, make sure you have all the necessary octomap libraries:
 apt-get install ros-<distro>-octomap-*
 ```
 
-Now build your workspace:
+Now make sure you build in Release and compile your workspace:
 ```sh
+catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
 catkin build
 ```
 
