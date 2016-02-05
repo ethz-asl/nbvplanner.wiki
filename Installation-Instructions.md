@@ -1,4 +1,4 @@
-The use of this package requires the installation of ROS, ideally Indigo (tested) or later. Refer to the ROS tutorials for further information. To set up the planner copy it to your catkin workspace along with its dependencies: 
+The use of this package requires the installation of ROS, ideally Indigo or Jade (tested), or later. Refer to the ROS tutorials for further information. To set up the planner copy it to your catkin workspace along with its dependencies: 
 
 ```sh
 git clone https://github.com/ethz-asl/nbvplanner.git
