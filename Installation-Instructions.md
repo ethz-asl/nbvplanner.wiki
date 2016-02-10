@@ -15,6 +15,7 @@ git clone https://github.com/ethz-asl/mav_comm.git
 Moreover, make sure you have all the necessary octomap libraries:
 ```sh
 apt-get install ros-<distro>-octomap-*
+apt-get install python-catkin-tools
 ```
 
 Now make sure you build in Release and compile your workspace:
