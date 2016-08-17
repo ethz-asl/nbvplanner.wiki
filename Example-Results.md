@@ -8,3 +8,10 @@ After the flight, planned by the receding horizon next best view planner, the re
 ![Reconstructed point cloud](https://github.com/ethz-asl/nbvplanner/blob/master/demo/pointcloud.png)
 
 ![Reconstructed mesh](https://github.com/ethz-asl/nbvplanner/blob/master/demo/mesh.png)
+
+# Simulation Results
+A large bridge was explored (left) and inspected (right) in a complicated simulation scenario.
+
+![Large bridge](https://cloud.githubusercontent.com/assets/2298059/17750737/443eac56-64c4-11e6-9b12-8d885bc1879e.png)
+
+The Matlab figures can be downloaded [here](https://github.com/ethz-asl/nbvplanner/files/423494/bridge.tar.gz).
